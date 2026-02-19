@@ -1,0 +1,69 @@
+﻿@page
+@model Gym.Web.Pages.Members.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Member</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Member.MemberId" />
+            <div class="form-group">
+<span class="text-danger">*</span>
+                <label asp-for="Member.FullName" class="control-label"></label>
+                <input asp-for="Member.FullName" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Member.FullName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+<span class="text-danger">*</span>
+                <label asp-for="Member.Email" class="control-label"></label>
+                <input asp-for="Member.Email" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Member.Email" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+<span class="text-danger">*</span>
+                <label asp-for="Member.Phone" class="control-label"></label>
+                <input asp-for="Member.Phone" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Member.Phone" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Member.BirthDate" class="control-label"></label>
+                <input asp-for="Member.BirthDate" class="form-control" />
+                <span asp-validation-for="Member.BirthDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Member.JoinDate" class="control-label"></label>
+                <input asp-for="Member.JoinDate" class="form-control" />
+                <span asp-validation-for="Member.JoinDate" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="Member.IsActive" /> @Html.DisplayNameFor(model => model.Member.IsActive)
+                </label>
+            </div>
+            <div class="form-group">
+<span class="text-danger">*</span>
+                <label asp-for="Member.UserId" class="control-label"></label>
+                <input asp-for="Member.UserId" class="form-control" aria-required="true"/>
+                <span asp-validation-for="Member.UserId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gym.Web", "Gym.Web.csproj", "{CA5F36BD-0905-4F0C-841F-D21E26B80188}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gym.Mobile", "..\Gym.Mobile\Gym.Mobile.csproj", "{CEB91FFC-8681-4E02-B0D1-E0E8F664F745}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA5F36BD-0905-4F0C-841F-D21E26B80188}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA5F36BD-0905-4F0C-841F-D21E26B80188}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA5F36BD-0905-4F0C-841F-D21E26B80188}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA5F36BD-0905-4F0C-841F-D21E26B80188}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEB91FFC-8681-4E02-B0D1-E0E8F664F745}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEB91FFC-8681-4E02-B0D1-E0E8F664F745}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEB91FFC-8681-4E02-B0D1-E0E8F664F745}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEB91FFC-8681-4E02-B0D1-E0E8F664F745}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59CE44BC-E6FD-43B1-B995-C9D8D36E6335}
+	EndGlobalSection
+EndGlobal
