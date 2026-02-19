@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Gym.Mobile.MainPage"
+             Title="Gym Mobile">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Label Text="Client Login" FontSize="22" />
+
+            <Entry x:Name="EmailEntry" Placeholder="Email" Keyboard="Email" />
+            <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True" />
+
+            <Button Text="Login" Clicked="OnLoginClicked" />
+
+            <BoxView HeightRequest="1" />
+
+            <Label Text="Subscription" FontSize="22" />
+
+            <Label x:Name="SubInfoLabel" Text="Not loaded" />
+
+            <Button Text="Load Active Subscription" Clicked="OnLoadSubClicked" />
+
+            <Button Text="Check-in" Clicked="OnCheckInClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
